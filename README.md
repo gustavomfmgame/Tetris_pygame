@@ -1,3 +1,3 @@
 # Tetris_pygame
 
-https://github.com/user-attachments/assets/018333a1-b5e3-43d6-a993-993e50108f24
+https://github.com/user-attachments/assets/29481bd8-bbb4-4a79-a6a8-a990831cdf14
