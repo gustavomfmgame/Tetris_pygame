@@ -5,7 +5,7 @@ pygame.init()
 
 paredesmapa = []
 
-colunas = 12
+colunas = 17
 linhas = 22
 
 mapa = [[' ' for i in range(colunas)]for j in range (linhas)]
@@ -13,10 +13,11 @@ mapa = [[' ' for i in range(colunas)]for j in range (linhas)]
 for i in range(linhas):
     mapa[i][0] = '#'
     mapa[i][-1] = '#'
+    mapa[i][11] = '#'
 
-for j in range(colunas):
-    mapa[0][j] = "#"
-    mapa[-1][j] = "#"
+for k in range(colunas):
+    mapa[0][k] = "#"
+    mapa[-1][k] = "#"
 
 for i, linha in enumerate (mapa):
     for j, caractere in enumerate(linha):
